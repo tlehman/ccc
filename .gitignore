@@ -1,4 +1,5 @@
 ccc
-cache/*.HTM
+ccc.wasm
+cache/
 .DS_Store
 .vscode/
